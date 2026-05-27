@@ -13,7 +13,7 @@ a.nav-link {
     background-color: #BFD7ED;
 }
 .bg-brand-01 {
-    background-color: #68BBE3; 
+    background-color: #033f5d; 
 }
 .bg-brand-02 {
     background-color: #0E86D4;
@@ -51,8 +51,8 @@ a.nav-link {
 
 .btn-green:hover {
     color: #fff;
-    background-color: #0E86D4;
-    border-color: #0E86D4;
+    background-color: #ef260b;
+    border-color: #c22304;
 }
 
 .btn-yellow {
